@@ -1,1 +1,1 @@
-# Technology-Apprenticeship-Job-Simulation
+Completed a Technology Apprentice Job Simulation, gaining hands-on experience in technical problem-solving, solution design, project documentation, and applying technology to solve real-world business challenges.
